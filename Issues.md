@@ -2,7 +2,7 @@
 - [ ] When you hit next song it shouldn’t flip from playing to pause
 - [ ] Free form search on any filter list
 - [ ] Photo for each artist to use on the artist page
-- [ ] Favorite artist on artist screen
+- [x] Favorite artist on artist screen
 - [ ] Favoriting an artist on the list shifts the whole list down under your finger
 - [ ] Player three dot download for offline
 - [ ] Player controls need more X padding
@@ -15,8 +15,9 @@
 - [ ] Venues don’t show any venues with zero shows
 - [ ] Offline filter button should say Downloads
 - [ ] Cancel queued downloaded tracks action
+- [ ] Strip HTML tags from short description
+- [x] today in history on artist page
 
 ### API
 
-- [ ] Strip HTML tags from short description
 - [ ] Phish import duplicates tracks

@@ -7,13 +7,16 @@
 - [ ] Player three dot download for offline
 - [ ] Player controls need more X padding
 - [ ] Tap on player controls title should take you to the show
-- [ ] Strip HTML tags from short description
 - [ ] Next button should be disabled when at end of queue
 - [ ] Shuffle and loop option
 - [ ] Buffering/loading indicator when switching songs
 - [ ] Include Queue in the player title
 - [ ] Player cannot go back to the previous song
 - [ ] Venues don’t show any venues with zero shows
-- [ ] Phish import duplicates tracks
 - [ ] Offline filter button should say Downloads
 - [ ] Cancel queued downloaded tracks action
+
+### API
+
+- [ ] Strip HTML tags from short description
+- [ ] Phish import duplicates tracks

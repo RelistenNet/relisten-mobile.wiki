@@ -16,3 +16,4 @@
 - [ ] Venues don’t show any venues with zero shows
 - [ ] Phish import duplicates tracks
 - [ ] Offline filter button should say Downloads
+- [ ] Cancel queued downloaded tracks action

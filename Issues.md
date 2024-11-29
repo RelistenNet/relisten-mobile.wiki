@@ -1,18 +1,18 @@
-[ ]  Android auto doesn’t work? It doesn’t play until you open a diferent music app and try playing something in Spotify and then the Relisten track starts
-[ ]  When you hit next song it shouldn’t flip from playing to pause
-[ ]  Free form search on any filter list
-[ ]  Photo for each artist to use on the artist page
-[ ]  Favorite artist on artist screen
-[ ]  Favoriting an artist on the list shifts the whole list down under your finger
-[ ]  Player three dot download for offline
-[ ]  Player controls need more X padding
-[ ]  Tap on player controls title should take you to the show
-[ ]  Strip HTML tags from short description
-[ ]  Next button should be disabled when at end of queue
-[ ]  Shuffle and loop option
-[ ]  Buffering/loading indicator when switching songs
-[ ]  Include Queue in the player title
-[ ]  Player cannot go back to the previous song
-[ ]  Venues don’t show any venues with zero shows
-[ ]  Phish import duplicates tracks
-[ ]  Offline filter button should say Downloads
+- [ ] Android auto doesn’t work? It doesn’t play until you open a diferent music app and try playing something in Spotify and then the Relisten track starts
+- [ ] When you hit next song it shouldn’t flip from playing to pause
+- [ ] Free form search on any filter list
+- [ ] Photo for each artist to use on the artist page
+- [ ] Favorite artist on artist screen
+- [ ] Favoriting an artist on the list shifts the whole list down under your finger
+- [ ] Player three dot download for offline
+- [ ] Player controls need more X padding
+- [ ] Tap on player controls title should take you to the show
+- [ ] Strip HTML tags from short description
+- [ ] Next button should be disabled when at end of queue
+- [ ] Shuffle and loop option
+- [ ] Buffering/loading indicator when switching songs
+- [ ] Include Queue in the player title
+- [ ] Player cannot go back to the previous song
+- [ ] Venues don’t show any venues with zero shows
+- [ ] Phish import duplicates tracks
+- [ ] Offline filter button should say Downloads

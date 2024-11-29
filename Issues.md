@@ -21,6 +21,7 @@
 * different offline icon (arrow down) -> Arrow Down
 * empty data screens -- especially when offline filter is on
 * Replace offline filter with My Library filter
+* Only have hearts for shows and artists
 
 ### API
 

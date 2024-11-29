@@ -18,10 +18,11 @@
 - [ ] Strip HTML tags from short description
 - [x] today in history on artist page
 
-* different offline icon (arrow down) -> Arrow Down
-* empty data screens -- especially when offline filter is on
-* Replace offline filter with My Library filter
-* Only have hearts for shows and artists
+- [ ] different offline icon (arrow down) -> Arrow Down -- need a better icon
+- [ ] empty data screens -- especially when offline filter is on
+- [ ] Replace offline filter with My Library filter
+- [ ] Only have hearts for shows and artists and not as a action on a list
+- [ ] queued download move to outline of cloud (or DL'd icon)
 
 ### API
 

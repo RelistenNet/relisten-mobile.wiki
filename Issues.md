@@ -3,9 +3,9 @@
 - [ ] Free form search on any filter list
 - [ ] Photo for each artist to use on the artist page
 - [x] Favorite artist on artist screen
-- [ ] Favoriting an artist on the list shifts the whole list down under your finger
+- [x] Favoriting an artist on the list shifts the whole list down under your finger
 - [ ] Player three dot download for offline
-- [ ] Player controls need more X padding
+- [x] Player controls need more X padding
 - [ ] Tap on player controls title should take you to the show
 - [ ] Next button should be disabled when at end of queue
 - [ ] Shuffle and loop option
@@ -13,16 +13,16 @@
 - [ ] Include Queue in the player title
 - [ ] Player cannot go back to the previous song
 - [ ] Venues don’t show any venues with zero shows
-- [ ] Offline filter button should say Downloads
-- [ ] Cancel queued downloaded tracks action
+- [x] Offline filter button should say Downloads
+- [x] Cancel queued downloaded tracks action
 - [ ] Strip HTML tags from short description
 - [x] today in history on artist page
 
-- [ ] different offline icon (arrow down) -> Arrow Down -- need a better icon
+- [x] different offline icon (arrow down) -> Arrow Down -- need a better icon
 - [x] empty data screens -- especially when offline filter is on
 - [x] Replace offline filter with My Library filter
 - [x] Only have hearts for shows and artists and not as a action on a list
-- [ ] queued download move to outline of cloud (or DL'd icon)
+- [x] queued download move to outline of cloud (or DL'd icon)
 - [x] hide description, lineage on show detail
 - [x] non ideal state
 

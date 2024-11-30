@@ -11,7 +11,7 @@
 - [ ] Shuffle and loop option
 - [ ] Buffering/loading indicator when switching songs
 - [ ] Include Queue in the player title
-- [ ] Player cannot go back to the previous song
+- [x] Player cannot go back to the previous song
 - [ ] Venues don’t show any venues with zero shows
 - [x] Offline filter button should say Downloads
 - [x] Cancel queued downloaded tracks action

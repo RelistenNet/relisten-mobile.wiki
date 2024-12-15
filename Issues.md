@@ -1,4 +1,5 @@
 - [ ] Android auto doesn’t work? It doesn’t play until you open a diferent music app and try playing something in Spotify and then the Relisten track starts
+- [ ] ability to reorder tracks in playback queue
 - [x] When you hit next song it shouldn’t flip from playing to pause
   (can't reproduce?)
 - [ ] Free form search on any filter list

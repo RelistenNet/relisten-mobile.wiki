@@ -19,7 +19,7 @@
 - [x] Venues don’t show any venues with zero shows
 - [x] Offline filter button should say Downloads
 - [x] Cancel queued downloaded tracks action
-- [ ] Strip HTML tags from short description
+- [x] Strip HTML tags from short description -- fixed by not showing description on show page
 - [x] today in history on artist page
 
 - [x] different offline icon (arrow down) -> Arrow Down -- need a better icon

@@ -13,6 +13,8 @@
 - [ ] Buffering/loading indicator when switching songs
   Not sure what this means? Maybe already solved?
 - [ ] Include Queue in the player title
+- [ ] Header jank when switching tabs
+- [ ] Filtering per page
 - [x] Player cannot go back to the previous song
 - [x] Venues don’t show any venues with zero shows
 - [x] Offline filter button should say Downloads
